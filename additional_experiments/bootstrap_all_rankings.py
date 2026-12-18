@@ -86,7 +86,6 @@ RANKINGS = [
          test_dir='workspace/dataset/reg_240/test',
          model='models/index_prediction/planet_arcadis/best.pth'),
 
-    # ---- TODO: fill in the three below (column name, n_max, test_dir, model)
     dict(key='corporate_knights', name='Sustainable Cities by Corporate Knights',
          csv=SCI2_CSV, column='Sustainable cities by Corporate Knights', n_max=50,
          index_regex=CODE_IN_PARENS,
@@ -97,7 +96,6 @@ RANKINGS = [
          index_regex=CODE_IN_PARENS,
          test_dir='workspace/dataset/reg_240_gr/test',
          model='models/index_prediction/grosvenor/best.pth'),
-    # ----
 
     dict(key='at_kearney', name='Global Cities by AT Kearney',
          csv=SCI2_CSV, column='Global Cities by AT Kearney', n_max=156,
@@ -105,13 +103,11 @@ RANKINGS = [
          test_dir='workspace/dataset/reg_240_atk/test',
          model='models/index_prediction/at_kearney/best.pth'),
 
-    # ---- TODO
     dict(key='european_gc', name='European Green City Index',
          csv=SCI2_CSV, column='European Green City index', n_max=30,
          index_regex=CODE_IN_PARENS,
          test_dir='workspace/dataset/reg_240_eu_gc/test',
          model='models/index_prediction/eu_green_cities/best.pth'),
-    # ----
 
     dict(key='us_gc', name='US and Canada Green City Index',
          csv=SCI2_CSV, column='US and Canada Green City index', n_max=27,
